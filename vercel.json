@@ -1,0 +1,4 @@
+{
+  "functions": { "api/card.py": { "maxDuration": 15, "memory": 1024, "includeFiles": "fonts/**" } },
+  "rewrites": [ { "source": "/card", "destination": "/api/card" } ]
+}
